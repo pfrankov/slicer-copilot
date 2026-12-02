@@ -48,7 +48,6 @@
     "cli-table3": "^0.6.5",
     "commander": "^12.1.0",
     "dotenv": "^16.4.5",
-    "fast-xml-parser": "^4.5.0",
     "figures": "^6.1.0",
     "jszip": "^3.10.1",
     "openai": "^4.77.4",
